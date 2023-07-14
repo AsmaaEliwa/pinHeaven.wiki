@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-` users table `
+### ` users table `
 
 | Column Name       | Data Type | Details                   |
 |-------------------|-----------|---------------------------|
@@ -18,4 +18,75 @@
 * has_many followers
 * has_many followings
 
+### `pins`
+| Column Name   | Data Type | Details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `title`       | string    | not null                       |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `description` | string    |                                |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+
+* index on user_id
+* belongs_to user
+* optional description
+
+### `boards `
+| Column Name   | Data Type | Details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `title`       | string    | not null                       |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `description` | string    |                                |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+
+* index on user_id
+* has_many pins
+* belongs_to user
+
+### `follow `
+| Column Name    | Data Type | Details                        |
+|----------------|-----------|--------------------------------|
+| `id`           | integer   | not null, primary key          |
+| `name`         | string    | not null                       |
+| `follower_id`  | integer   | not null, indexed, foreign key |
+| `following_id` | integer   | not null, indexed, foreign key |
+| `created_at`   | datetime  | not null                       |
+| `updated_at`   | datetime  | not null                       |
+
+* index on follower_id
+* index on following_id
+* index on [:follower_id, :following_id], unique: true
+* belongs_to user
+
+### `likes `
+| Column Name    | Data Type | Details                        |
+|----------------|-----------|--------------------------------|
+| `id`           | integer   | not null, primary key          |
+| `name`         | string    | not null                       |
+| `follower_id`  | integer   | not null, indexed, foreign key |
+| `following_id` | integer   | not null, indexed, foreign key |
+| `created_at`   | datetime  | not null                       |
+| `updated_at`   | datetime  | not null                       |
+
+* index on liker_id
+* index on pin_id
+* index on [:liker_id, :pin_id], unique: true
+* belongs_to user
+
+### `comments `
+| Column Name  | Data Type | Details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `pin_id`     | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* index on user_id
+* index on pin_id
+* index on [:user_id, :pin_id], unique: true
+* belongs_to user
 
