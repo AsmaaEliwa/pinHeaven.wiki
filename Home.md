@@ -4,6 +4,6 @@ Welcome to the pinHeaven wiki!
 
 * ###  [MVP List](MVP-List)
 * ### [Database Schema](Schema)
-* ### [Sample State]()
+* ### [Sample State](Sample-State)
 * ### [Frontend Routes and Components]()
 * ### [Backend Routes](Backend-Routes)
