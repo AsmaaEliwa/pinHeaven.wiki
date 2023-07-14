@@ -5,6 +5,6 @@ pinHeaven, a Pinterest clone, it is a social media platform that allows you to s
 # Feature List
 1. Hosting on Heroku (0.5 days)
 2. User authentication (signUp, signIn, signOut and demo user) (2 days)
--Users can sign up, sign in, sign out.
--Users can use a demo login to try the site.
--Users can't use certain features without logging in.
+*Users can sign up, sign in, sign out.
+*Users can use a demo login to try the site.
+*Users can't use certain features without logging in.
