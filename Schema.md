@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-= = users table = =
+` users table `
 
 `very important words`
 
