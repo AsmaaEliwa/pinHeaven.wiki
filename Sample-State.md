@@ -1,5 +1,5 @@
 # Sample State
-{
+  {
    entities {
      users: {
        1: {
@@ -96,8 +96,8 @@
            following_id: 2
         }
      }
-   },
+    },
   
-  session: { currentUserId: 1 }
+     session: { currentUserId: 1 }
   
-}
+   }
