@@ -1,8 +1,8 @@
 # Sample State
-  {
-   entities {
-     users: {
-       1: {
+    {
+      entities {
+        users: {
+         1: {
            id: 1,
            username: "asmaa",
            email: "asmaa@gmail.com",
