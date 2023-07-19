@@ -20,7 +20,7 @@
   * EditPinForm
 
 
-## `WhenLogged In?`
+## `When Logged In?`
 
 `/Home`
   * SessionForm
