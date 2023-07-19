@@ -1,17 +1,37 @@
 # Frontend Routes
 
 ## `Logged In?`
-** `/home`
-PinIndex
-PinIndexItem
-/users/:userId
-Profile
-SavedPinsIndex
-SavedPinsIndexItem
-/pins/new
-NewPinForm
-/pins/:pinId
-PinShow
-/pins/:pinId/edit
-EditPinForm
-Footer
+ `/home`
+   * PinIndex
+     * PinIndexItem
+
+`/users/:userId`
+  * Profile
+   * SavedPinsIndex
+    * SavedPinsIndexItem
+
+`/pins/new`
+   * NewPinForm
+
+`/pins/:pinId`
+  * PinShow
+
+`/pins/:pinId/edit`
+  * EditPinForm
+
+
+## `WhenLogged In?`
+
+`/Home`
+  * SessionForm
+
+`/login`
+ * SessionForm
+
+`/signup`
+ * SessionForm
+
+
+
+
+
