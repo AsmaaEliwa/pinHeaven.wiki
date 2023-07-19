@@ -1,5 +1,5 @@
 Welcome to the pinHeaven wiki!
-live: [PinHeaven](MVP-List) 
+live: [PinHeaven](Home) 
 # pinHeaven Design Documents
 
 + ### [MVP List](MVP-List)
