@@ -11,6 +11,14 @@
 * `POST /api/users `- create a new user (sign up)
 * `PATCH /api/users/:id `- edit current user profile
 
+## `boards`
+
+* `GET /api/boards/:id `- render show information for a specific board
+* `POST /api/boards` - create a new board
+* `PATCH /api/boards/:id` - update a specific board
+* `DELETE /api/boards/:id` - delete a specific board
+
+
 
 ## `pins`
 
@@ -21,10 +29,12 @@
 * `DELETE /api/pins/:id` - delete a specific pin
 
 ## `comments `
+* `GET /api/pins/:id/comments `- show comments on pin
 * `POST /api/pins/:id/comments `- create a new comment on pin
 * `PATCH /api/pins/:id/comments/:commentId `- edit comment on pin
 * `DELETE /api/pins/:id/comments/:commentId `- delete comment on pin
 
 ## `likes `
+* `GET /api/pins/:id/likes `- get likes on pin
 * `POST /api/pins/:id/likes `- create a new like on pin
 * `DELETE /api/pins/:id/likes/:likeId `- delete like on pin
