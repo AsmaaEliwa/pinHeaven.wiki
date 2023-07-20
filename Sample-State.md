@@ -83,18 +83,18 @@
         },
         2: {
            id: 2
-           follower_id: 2,
-           following_id: 1
+           followerId: 2,
+           followingId: 1
         },
         3: {
            id: 3
-           follower_id: 3,
-           following_id: 1
+           followerId: 3,
+           followingId: 1
         },
         4: {
            id: 4
-           follower_id: 3,
-           following_id: 2
+           followerId: 3,
+           followingId: 2
         }
      }
     },
