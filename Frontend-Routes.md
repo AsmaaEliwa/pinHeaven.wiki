@@ -1,6 +1,6 @@
 # Frontend Routes
 
-## `Logged In?`
+## `When Logged In?`
  `/home`
    * PinIndex
      * PinIndexItem
