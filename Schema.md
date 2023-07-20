@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-### ` users table `
+### ` users `
 
 | Column Name       | Data Type | Details                   |
 |-------------------|-----------|---------------------------|
@@ -48,11 +48,10 @@
 * has_many pins
 * belongs_to user
 
-### `follow `
+### `follows `
 | Column Name    | Data Type | Details                        |
 |----------------|-----------|--------------------------------|
 | `id`           | integer   | not null, primary key          |
-| `name`         | string    | not null                       |
 | `follower_id`  | integer   | not null, indexed, foreign key |
 | `following_id` | integer   | not null, indexed, foreign key |
 | `created_at`   | datetime  | not null                       |
@@ -82,6 +81,7 @@
 | Column Name  | Data Type | Details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
+| `body`       | data      | not null                       |
 | `user_id`    | integer   | not null, indexed, foreign key |
 | `pin_id`     | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
@@ -89,6 +89,17 @@
 
 * index on user_id
 * index on pin_id
-* index on [:user_id, :pin_id], unique: true
 * belongs_to user
 
+### `board_pins `
+| Column Name  | Data Type | Details                        |
+|--------------|-----------|--------------------------------|
+| ` id  `      | integer   | not null, primary key          |  
+| `board_id`   | integer   | not null, indexed, foreign key |       
+| `pin_id`     | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+*  joins table
+* index on pin_id
+* index on board_id
+* index on [:board_id, :pin_id], unique: true
