@@ -29,15 +29,16 @@
 
 * `GET /api/pins/:id` - render show information for a specific pin
 * `POST /api/pins `- create a new pin
-* `POST /api/pins/:id/likes `- create a new like on the pin
 * `PATCH /api/pins/:id` - update a specific pin
 * `DELETE /api/pins/:id` - delete a specific pin
 
+# Bonus 
+
 ## `comments `
-* `POST /api/pins/:id/comments `- create a new comment on pin
-* `PATCH /api/comments/:commentId `- edit comment on pin
-* `DELETE /api/comments/:commentId `- delete comment on pin
+* `POST /api/pins/:pin_id/comments `- create a new comment on pin
+* `PATCH /api/comments/:id `- edit comment on pin
+* `DELETE /api/comments/:id `- delete comment on pin
 
 ## `likes `
-* `POST /api/pins/:id/likes `- create a new like on pin
-* `DELETE /api/likes/:likeId `- delete like on pin
+* `POST /api/pins/:pin_id/likes `- create a new like on pin
+* `DELETE /api/likes/:id `- delete like on pin
