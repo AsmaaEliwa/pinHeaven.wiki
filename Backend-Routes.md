@@ -1,7 +1,12 @@
 # Backend Routes
 
+##  HTML
++ GET / - StaticPagesController#root
+
+## API Endpoints
 
 ## `session`
+* `GET /api/session `- show current signed in user.
 * `POST /api/session `- create a new session (log in).
 * `DELETE /api/session` - delete current session (log out).
 
@@ -29,12 +34,10 @@
 * `DELETE /api/pins/:id` - delete a specific pin
 
 ## `comments `
-* `GET /api/pins/:id/comments `- show comments on pin
 * `POST /api/pins/:id/comments `- create a new comment on pin
-* `PATCH /api/pins/:id/comments/:commentId `- edit comment on pin
-* `DELETE /api/pins/:id/comments/:commentId `- delete comment on pin
+* `PATCH /api/comments/:commentId `- edit comment on pin
+* `DELETE /api/comments/:commentId `- delete comment on pin
 
 ## `likes `
-* `GET /api/pins/:id/likes `- get likes on pin
 * `POST /api/pins/:id/likes `- create a new like on pin
-* `DELETE /api/pins/:id/likes/:likeId `- delete like on pin
+* `DELETE /api/likes/:likeId `- delete like on pin
