@@ -15,19 +15,18 @@ pinHeaven, a Pinterest clone, it is a social media platform that allows you to s
 * Logged in users can create pins 
 * Pins can also be edited, saved, unsaved, and deleted 
 
-### 4. Profile and Boards (3 days)
+### 4. Profile (3 days)
 * Logged in users can view their profile page
 * Profile page will display their saved pins, boards, and follower count
-* Profile page will have a section for boards
-* Logged in users can edit their pins and their boards
+
 
 ### 5. Follows (2 days)
 * User can follow and unfollow
 * Users can view all their followers and following on their profile page
 
-### 6. Likes (2 days)
-* Logged in users can like others pins
-* Users can see number of likes and the liker of an image 
+### 6. Boards (2 days)
+* Profile page will have a section for boards
+* Logged in users can edit their pins and their boards
 
 ### 7. Production README (1 day)
 
