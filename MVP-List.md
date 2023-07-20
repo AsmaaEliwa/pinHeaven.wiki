@@ -29,6 +29,15 @@ pinHeaven, a Pinterest clone, it is a social media platform that allows you to s
 * Logged in users can edit their pins and their boards
 
 ### 7. Production README (1 day)
+ 
+## Bonus features 
 
+### 8. likes 
+* Logged in users can view pins and like them 
+* Logged in users can unlike the pin 
+
+### 9. Comments  
+* Logged in users can view pins and add comments to them 
+* Logged in users can edit their comments on the pins 
 
 
