@@ -98,7 +98,16 @@
         }
      }
     },
-  
+ui: {
+    loading: true/false,
+    modalOpen: true/false
+  },
+  errors: {
+    userErrors: ["Username/email or Password can't be blank"],
+    sessionErrors: ["Invalid Username/email or Password "],
+    pinErrors: ["Title can't be blank"],
+    boardErrors: ["Name can't be blank"]
+  }, 
      session: { currentUserId: 1 }
   
   }
