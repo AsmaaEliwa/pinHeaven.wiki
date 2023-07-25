@@ -1,6 +1,6 @@
 Welcome to the pinHeaven wiki! 
 # pinHeaven Design Documents
-Live: [PinHeaven](Home)
+Live: [PinHeaven](https://pinheaven.onrender.com)
 + [MVP List](MVP-List)
 + [Database Schema](Schema)
 + [Sample State](Sample-State)
